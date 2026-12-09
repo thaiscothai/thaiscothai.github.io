@@ -43,3 +43,8 @@
 .video-more{margin-top:26px}.quick-bites-home{margin-top:64px;padding-top:42px;border-top:1px solid #66503c}.quick-video-frame{aspect-ratio:9/16;max-width:310px;margin:0 auto}.quick-video-frame>img{object-fit:cover}.quick-video .tile-body{text-align:center}.quick-bites-grid{align-items:start}
 @media(max-width:850px){.quick-video-frame{max-width:280px}}
 @media(max-width:550px){.quick-video-frame{max-width:100%;aspect-ratio:9/16}}
+
+
+/* Free recipes feature image: supporting image, not a second hero */
+.free-recipes-feature-image{width:74%!important;max-height:390px!important;object-fit:cover;justify-self:center}
+@media(max-width:850px){.free-recipes-feature-image{width:76%!important;max-height:350px!important}}
